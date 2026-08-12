@@ -1,0 +1,18 @@
+name: wenz_draw
+description: "跨平台高性能无限画布绘图 SDK：类 Excalidraw 风格的无限画布，支持平移缩放、多元素绘制、图层管理、撤销重做与插件化工具系统。"
+version: 0.1.0
+repository: https://github.com/wenz/wenz_draw
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  uuid: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
